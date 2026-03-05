@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Copy Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Landing Copy Generator</h1>
+  <p class="subtitle">Generate compelling landing page copy from your product details.</p>
+  <div class="layout">
+    <div class="panel">
+      <h2>Product Details</h2>
+      <label>Product / Company name</label>
+      <input type="text" id="productName" placeholder="Acme Analytics">
+      <label>Ideal customer profile (ICP)</label>
+      <input type="text" id="icp" placeholder="e.g. SaaS founders, B2B sales teams">
+      <label>Primary benefit / value prop</label>
+      <textarea id="valueProp" placeholder="Cuts reporting time by 80% with automated dashboards"></textarea>
+      <label>Key features (comma separated)</label>
+      <input type="text" id="features" placeholder="Real-time sync, AI summaries, Slack alerts">
+      <label>Tone</label>
+      <select id="tone">
+        <option value="bold">Bold &amp; Direct</option>
+        <option value="friendly">Friendly &amp; Approachable</option>
+        <option value="professional">Professional &amp; Trustworthy</option>
+        <option value="playful">Playful &amp; Creative</option>
+      </select>
+      <label>CTA action</label>
+      <input type="text" id="ctaAction" placeholder="Start free trial">
+      <button id="generateBtn">Generate Copy</button>
+    </div>
+    <div id="outputArea">
+      <div class="empty-state">Fill in the form and click Generate to see your landing page copy.</div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
